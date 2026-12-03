@@ -34,6 +34,8 @@ for i, s in enumerate(SEGS):
 
 ly = occ.set_index("date")["total"]
 naive = [int(ly.get((pd.Timestamp(d) - pd.Timedelta(days=364)).strftime("%Y-%m-%d"), 0)) for d in dates]
+occi = occ.set_index("date")
+ly_seg = {k: [int(occi[k].get((pd.Timestamp(d) - pd.Timedelta(days=364)).strftime("%Y-%m-%d"), 0)) for d in dates] for k in SEGS}
 
 out = {
     "hotel": {"name": "Szélcsend Hotel", "place": "Balatonfüred", "rooms": 42},
@@ -43,6 +45,7 @@ out = {
     "actual": {k: fut[k].tolist() for k in SEGS + ["total"]},
     "forecast": fc,
     "lastYear": naive,
+    "lastYearSeg": ly_seg,
     "calendar": {k: cf[k].astype(int).tolist() for k in ["weekend", "holiday", "long_weekend", "nye", "valentine"]}
     | {"school_break": r(cf.school_break)},
     "shocks": shocks,

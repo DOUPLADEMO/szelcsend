@@ -2,7 +2,7 @@
 
 # Szélcsend kreatívgép
 
-Demó arról, hogyan lesz egy idősor-előrejelzésből automatikusan hirdetés. Egy fiktív, 42 szobás balatonfüredi szálloda foglaltságát a Google TimesFM-3 modellje jelzi előre szegmensenként. A gép napról napra figyeli, kilóg-e a valóság az előrejelzési sávból, és ha igen, a helyzethez illő kreatívot élesíti: kép, hirdetésszöveg, Google-címsorok, médiaakció.
+Prediktív és proaktív marketing demó. Egy fiktív, 42 szobás balatonfüredi szálloda foglaltságát a Google TimesFM-3 modellje jelzi előre szegmensenként. A gép hetekkel előre látja, mely hetek maradnak el a céltól és melyek telnek túl, a foglalási idő szerint előre elindítja a kampányt, minden kampányhoz három előre legyártott változattal. Ha a valóság mégis meglepi, a reaktív réteg élőben vált.
 
 A szálloda és az adatok kitaláltak. Az előrejelzés valódi modellfuttatás eredménye.
 
@@ -11,7 +11,9 @@ A szálloda és az adatok kitaláltak. Az előrejelzés valódi modellfuttatás 
 ```
 index.html        a weboldal (egyetlen fájl, statikus)
 data.json         előrejelzés, "valóság", naptár, backteszt-eredmények
-img/              7 előre gyártott kép (Nano Banana Pro, OpenArt, 4:5)
+img/              25 előre gyártott hírfolyamkép (Nano Banana Pro, OpenArt, 4:5)
+img/story/        24 Story-verzió (9:16), a hírfolyamképekből újrakomponálva
+brand/            DOUPLA logók
 pipeline/         az adat és az előrejelzés előállítása
   gen_data.py     szintetikus napi foglaltság 2022-01-01 – 2027-03-31, beépített sokkokkal
   forecast.py     TimesFM-3 backteszt és éles előrejelzés naptári covariate-ekkel
@@ -22,8 +24,9 @@ pipeline/         az adat és az előrejelzés előállítása
 
 - **Adat:** négy szegmens (párok, családok, céges, külföldi) napi foglalt szobái, szezonnal, hétvégékkel, ünnepekkel, iskolai szünetekkel. A 2026. december 3. utáni "valóságba" négy esemény van beépítve, amiről a modell nem tudhat (konkurens spa-nyitás, céges blokkfoglalás, ónos eső, osztrák utazási cikk).
 - **Előrejelzés:** `google/timesfm-3.0-pytorch`, a négy szegmens együtt, a naptár (hétvége, ünnep, hosszú hétvége, iskolai szünet, szilveszter, Valentin-nap) ismert jövőbeli covariate-ként. Kimenet: 10–90%-os sáv és medián, 119 napra.
-- **Trigger:** ha egy szegmens két egymást követő napon legalább 2 szobával a sáv alatt vagy felett van, élesedik a szegmenshez és irányhoz tartozó kreatív. Szegmensenként és irányonként 10 nap szünet.
-- **Kreatív:** 11 forgatókönyv (szegmens × irány, plusz naptári kampányok). A képeken nincs szöveg, az üzenet a hirdetésmezőkbe kerül, így egy kép több helyzetet is kiszolgál.
+- **Proaktív réteg:** hetente összeveti a várható foglaltságot a céllal (tavalyi azonos hét +5%). Ahol egy vendégtípus elmarad, kitöltő kampányt ütemez, ahol túltelhet, védekezőt (nincs kedvezmény, felár, terelés). Indítás a foglalási idő szerint: párok 14, családok 28, céges 21, külföldi 35 nappal a hét előtt.
+- **Három változat kampányonként:** A (pesszimista ág, erős ajánlat), B (várható), C (optimista ág, ajánlat nélkül). Az elmúlt 7 nap tempója dönti el, melyik fut. Minden változat: saját 4:5-ös kép, 9:16-os Story, hírlevél-tárgysor, HU vagy DE szöveg.
+- **Reaktív réteg:** ha egy szegmens két egymást követő napon legalább 2 szobával a sáv alatt vagy felett van, élesedik a szegmenshez és irányhoz tartozó kreatív. Szegmensenként és irányonként 10 nap szünet.
 
 Backteszt (2025-12-03 – 2026-03-31, napi WAPE): TimesFM-3 naptárral 11,2%, naptár nélkül 12,2%, "tavaly ugyanez a nap" 15,5%.
 
@@ -37,9 +40,9 @@ python forecast.py      # letölti a modellt a Hugging Face-ről, CPU-n kb. 20 m
 python build_data.py    # felülírja a ../data.json-t
 ```
 
-## Élő funkciók
+## Nincs futásidejű AI-hívás
 
-A Claude-os szöveg-újraírás és az OpenArt-os képgenerálás a claude.ai-on futó verzióban működik. A statikus oldalon ezek a gombok rejtve vannak, és az előre gyártott kép és szöveg látszik. Nyilvános oldalon ehhez egy kis szerveroldali függvény kellene (Anthropic API, OpenArt API).
+Az oldal teljesen statikus. Minden kép, Story és szöveg előre készült, futás közben a gép semmit nem generál, csak kiválaszt. Nyilvános megosztásnál így nem fogy semmilyen kredit vagy API-keret.
 
 ## Licenc-figyelmeztetés
 
