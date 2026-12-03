@@ -194,7 +194,7 @@ summary{cursor:pointer;min-height:32px}
   <a class="by" href="https://doupla.com" target="_blank" rel="noopener"><img src="brand/doupla-logo-white.png" alt="DOUPLA – Do more." width="97" height="38"><span>Made by DOUPLA for demo purposes</span></a>
   <div>
    <h1>Szélcsend kreatívgép</h1>
-   <p>Prediktív marketing egy fiktív, 42 szobás balatonfüredi hotelre. A TimesFM-3 előrejelzéséből a gép hetekkel előre látja, mely hetek maradnak el a céltól, és mely hetek telnek túl. A kampányt a foglalási idő szerint előre elindítja, minden kampányhoz három változatot gyárt le előre, és élőben vált, ha a valóság meglepi.</p>
+   <p>Fiktív, 42 szobás balatonfüredi hotel. TimesFM-3 előrejelzés, előre gyártott kampányok.</p>
   </div>
   <div class="clock"><span class="big" id="dDate">…</span><small id="dDay">Adatok betöltése…</small></div>
   <div class="ctrl">
@@ -232,24 +232,23 @@ summary{cursor:pointer;min-height:32px}
    <p><span class="k">Médiaakció: </span><span id="mAct"></span></p>
    <div id="mRsaWrap"><span class="k">Google keresési címsorok</span><div class="rsa" id="mRsa"></div></div>
   </div>
-  <p class="note" id="nStatus">Minden kép és szöveg előre legyártva. Futás közben a gép nem generál semmit, csak kiválasztja, melyik változat menjen ki.</p>
+  <p class="note" id="nStatus"></p>
  </aside>
 </div></section>
 
 <section class="band" style="padding-top:0" id="proaktiv"><div class="wrap card">
  <h2 id="pTitle">Proaktív kampánynaptár</h2>
- <p class="lede">A gép hetente összeveti az előrejelzést a céllal (tavalyi azonos hét +5%). Ahol egy vendégtípus elmarad, kitöltő kampányt ütemez, ahol a sáv teteje a kapacitást súrolja, védekezik: nem ad kedvezményt, felárat kér, máshova terel. Az indítás a vendégtípus foglalási idejéhez igazodik, így a hirdetés akkor fut, amikor a döntés születik, nem akkor, amikor már üres a szoba.</p>
  <div class="kpis" id="kpis"></div>
  <div class="gantt" id="gantt"></div>
- <div class="glegend"><span><i style="background:var(--cold)"></i>kitöltés: a hét elmarad a céltól</span><span><i style="background:var(--amber)"></i>védekezés: a hét túltelhet</span><span><i style="background:repeating-linear-gradient(90deg,var(--p50) 0 6px,transparent 6px 10px)"></i>előfutás: a kampány már fut, a vendég most dönt</span></div>
+ <div class="glegend"><span><i style="background:var(--cold)"></i>kitöltés</span><span><i style="background:var(--amber)"></i>védekezés</span><span><i style="background:repeating-linear-gradient(90deg,var(--p50) 0 6px,transparent 6px 10px)"></i>előfutás</span></div>
  <div class="camp" id="camp"></div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap two">
  <div class="card">
-  <h2>Reaktív réteg: szegmensek az utolsó 21 napban</h2>
+  <h2>Szegmensek, utolsó 21 nap</h2>
   <div id="segs"></div>
-  <p class="note">Kék: a sáv alatt. Borostyán: a sáv felett. Két egymást követő, legalább 2 szobás kilógás után indul a reaktív trigger, szegmensenként és irányonként 10 nap szünettel.</p>
+  <p class="note">Kék: a sáv alatt. Borostyán: a sáv felett.</p>
   <h3 style="margin-top:18px">Zavarj bele a valóságba</h3>
   <div class="shocks" id="shocks"></div>
  </div>
@@ -259,39 +258,15 @@ summary{cursor:pointer;min-height:32px}
  </div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap card">
- <h2>Mit tudunk még ebből</h2>
- <p class="lede">Az előrejelzés önmagában egy szám. Az érték abban van, hogy mit indít el, és mennyivel korábban. Ugyanez a motor ezekre is ráépíthető:</p>
- <div class="ideas">
-  <div class="idea"><h3>Ár és üzenet együtt</h3><p>A sáv teteje árat emel és kedvezményt tilt, az alja csomagot nyit. A revenue manager és a marketing ugyanabból a számból dolgozik.</p></div>
-  <div class="idea"><h3>Videóváltozatok előre</h3><p>Minden forgatókönyvhöz 6 másodperces Story-videó Seedance-szel, előre legyártva. A gép nem gyárt, csak választ, ezért nincs gyártási csúszás.</p></div>
-  <div class="idea"><h3>Médiakeret a lead idő szerint</h3><p>A büdzsé nem a hónap elején indul, hanem akkor, amikor az adott vendégtípus foglal. Ugyanabból a pénzből több szoba telik meg.</p></div>
-  <div class="idea"><h3>Hatásmérés beépítve</h3><p>A sáv az alapvonal: ami a kampány alatt fölé kerül, az a becsült hatás. A havi riport nem véleményt mond, hanem eltérést mér.</p></div>
-  <div class="idea"><h3>Kiskereskedelem és FMCG</h3><p>Termékkategóriánként ugyanez, a promóciós naptár covariate-ként. A gödör előtt indul a polcanyag, a hírlevél és a retail média.</p></div>
-  <div class="idea"><h3>Webshop és CRM</h3><p>A hírlevél témáját az elmaradó kategória adja, a szegmenst a vásárlási ciklus. A kampánynaptárt a gép tölti ki, az ember jóváhagy.</p></div>
- </div>
-</div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap card">
  <h2>Előre gyártott képkönyvtár</h2>
- <p class="note" style="margin:0 0 14px" id="libNote"></p>
  <div class="lib" id="lib"></div>
 </div></section>
 
-<section class="band" style="padding-top:0"><div class="wrap card method">
- <div>
-  <h2>Hogyan működik</h2>
-  <p>Az adat szintetikus: négy év napi foglaltsága négy vendégtípusra bontva, szezonnal, hétvégékkel, ünnepekkel, iskolai szünetekkel. Az előrejelzés valódi: a Google TimesFM-3 modellje (google/timesfm-3.0-pytorch) futott rajta, a négy szegmenst együtt kezelve, a naptárat ismert jövőbeli covariate-ként megkapva.</p>
-  <p>A proaktív réteg az előrejelzésből dolgozik, előre. Hetente összeveti a várható foglaltságot a céllal, kitöltő vagy védekező kampányt ütemez, és a vendégtípus foglalási ideje szerint indítja: a párokét 2, a családokét 4, a céges vendégekét 3, a külföldiekét 5 héttel előre. Minden kampányhoz három változat készül: a pesszimista, a várható és az optimista ágra. Hogy melyik fut, azt az elmúlt hét tényleges tempója dönti el.</p>
-  <p>A reaktív réteg azt kapja el, amit előre nem lehetett látni. A jövőbeli „valóságba” négy eseményt építettünk, amiről a modell nem tudhatott. A gép nem a sokkot ismeri fel, csak azt, hogy a szám kilóg a sávból, és arra a szegmensre és irányra szabott kreatívot élesít.</p>
-  <p class="note">Licenc: a TimesFM-3 súlyai a Hugging Face-en nem kereskedelmi licenc alatt érhetők el. Ügyfélmunka előtt ezt tisztázni kell. A bevételi számok egy feltételezett 58 000 Ft-os átlagos szobaárral számolnak.</p>
-  <details><summary>A szimulációba épített események (rendezői nézet)</summary><ul id="shockList"></ul></details>
- </div>
- <div>
-  <h2 style="font-size:20px">Backteszt: 2025. dec. 3. – 2026. márc. 31.</h2>
-  <p class="note" style="margin:0 0 10px">Átlagos abszolút eltérés a tényleges foglalt szobákhoz képest (WAPE), napi szinten. Kisebb a jobb.</p>
-  <div class="nums" id="nums"></div>
- </div>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <p class="note">Szintetikus adat, google/timesfm-3.0-pytorch, naptári covariate-ekkel. A modell súlyai nem kereskedelmi licenc alatt érhetők el.</p>
+ <details><summary>A szimulációba épített események</summary><ul id="shockList"></ul></details>
 </div></section>
 
 <footer class="band dfoot">
@@ -299,10 +274,10 @@ summary{cursor:pointer;min-height:32px}
   <a href="https://doupla.com" target="_blank" rel="noopener" style="border:0"><img src="brand/doupla-logo-white.png" alt="DOUPLA – Do more." width="164" height="64"></a>
   <div>
    <p><b>Made by DOUPLA for demo purposes.</b></p>
-   <p>A Szélcsend Hotel, a foglalási adatok és a hirdetések kitaláltak, a képek AI-val készültek. Az előrejelzést a Google TimesFM-3 modellje futtatta. Ha a saját adataitokon szeretnétek látni, írjatok.</p>
+   <p>A hotel, az adatok és a hirdetések kitaláltak.</p>
   </div>
   <nav aria-label="DOUPLA elérhetőségek"><a href="https://doupla.com" target="_blank" rel="noopener">doupla.com</a><a href="mailto:hello@doupla.com">hello@doupla.com</a></nav>
-  <small>© 2026 DOUPLA Kft. · AI-first kreatív és digitális ügynökség, Budapest. A demó nem valós szálloda ajánlata, a hirdetések nem futnak.</small>
+  <small>© 2026 DOUPLA Kft.</small>
  </div>
 </footer>
 
@@ -542,8 +517,8 @@ function renderCamp(){
  <div class="vars">${V[c.k][c.type].map((x,i)=>`<div class="var${i===on?" on":""}${c.type==="protect"?" pt":""}"><div class="vtop"><b>${VNAME[c.type][i]}</b>${i===on?`<span class="chip ${c.type==="fill"?"pro":"hot"}">élesítve</span>`:""}</div>
   <div class="thumbs"><img class="r45" src="${IMG[x.img]}" alt="${esc(IMGP[x.img])} (4:5)" loading="lazy"><img class="r916" src="img/story/${x.img}.jpg" alt="Story 9:16 változat" loading="lazy"></div>
   <h3>${esc(x.head)}</h3><p>${esc(x.prim)}</p><p class="nl">Hírlevél tárgysor: „${esc(x.nl)}”</p><p class="nl">CTA: ${esc(x.cta)} · ${esc(x.act)}</p>
-  <p class="nl">Mikor megy ki: ${VWHEN[c.type][i]}</p><div class="fmt"><span>Meta 4:5</span><span>Story 9:16</span><span>Hírlevél</span>${c.k==="kulfoldi"?"<span>DE</span>":"<span>HU</span>"}</div></div>`).join("")}</div>
- <p class="note">*Feltételezett 58 000 Ft-os átlagos szobaárral. Mindhárom változat saját 4:5-ös képpel és külön legenerált 9:16-os Story-verzióval a kampány indulása előtt elkészül, a gép csak választ közülük.</p>`;
+  <p class="nl">${VWHEN[c.type][i]}</p><div class="fmt"><span>Meta 4:5</span><span>Story 9:16</span><span>Hírlevél</span>${c.k==="kulfoldi"?"<span>DE</span>":"<span>HU</span>"}</div></div>`).join("")}</div>
+ <p class="note">*58 000 Ft-os átlagos szobaárral számolva.</p>`;
 }
 $("gantt").addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;sel=CAMPS.find(c=>c.id===b.dataset.c);selPinned=true;renderPro()});
 
@@ -565,12 +540,9 @@ $("log").onclick=e=>{const b=e.target.closest("button");if(!b)return;
  if(b.dataset.pro){sel=CAMPS.find(c=>c.id===b.dataset.pro);selPinned=true;renderPro();$("proaktiv").scrollIntoView({behavior:"smooth",block:"start"});return}
  const t=trig.find(x=>x.id===b.dataset.id);if(!t)return;const key=`${t.k}_${t.dir<0?"lo":"hi"}`;pin={kind:"react",id:t.id,t,k:t.k,c:{...PB[key],key}};renderAd();$("cState").scrollIntoView({behavior:"smooth",block:"nearest"})};
 
-$("libNote").textContent=`${IMGK.length} hírfolyamkép (4:5) és 24 külön legenerált Story-verzió (9:16), Nano Banana Pro, OpenArt. Mind előre készült: az oldal futás közben semmit nem generál. Szöveg nincs a képeken, az üzenet a hirdetésmezőkbe kerül.`;
 $("lib").innerHTML=IMGK.map(k=>{const n=Object.values(PB).filter(p=>p.img===k).length+SK.reduce((s,sk)=>s+["fill","protect"].reduce((t,ty)=>t+V[sk][ty].filter(x=>x.img===k).length,0),0);return `<figure><img src="${IMG[k]}" alt="${esc(IMGP[k])}" loading="lazy"><figcaption><b>${LBL[k]}</b>${n} forgatókönyvben szerepel</figcaption></figure>`}).join("");
 
 fetch("data.json").then(r=>r.json()).then(d=>{D=d;resetActual();CAMPS=plan();trig=compute();
- const bt=d.backtest,rows=[["TimesFM-3 + naptár",bt.wape_timesfm_cov,1],["TimesFM-3 naptár nélkül",bt.wape_timesfm_nocov,0],["Tavaly ugyanez a nap",bt.wape_naive_ly,0]],mx=Math.max(...rows.map(r=>r[1]));
- $("nums").innerHTML=rows.map(r=>`<div class="bar${r[2]?" best":""}"><span>${r[0]}</span><i style="width:${(r[1]/mx*100).toFixed(1)}%"></i><em>${r[1].toFixed(1).replace(".",",")}%</em></div>`).join("")+`<p class="note">Heti összesítésben: TimesFM-3 ${bt.wape_weekly_timesfm_cov.toFixed(1).replace(".",",")}%, tavalyi minta ${bt.wape_weekly_naive.toFixed(1).replace(".",",")}%. Egy szálloda, egy téli időszak: irányjelző, nem bizonyíték.</p>`;
  $("shockList").innerHTML=d.shocks.map(s=>`<li>${fs(s.from)}–${fs(s.to)}: ${esc(s.label)} (${SEG[s.seg]})</li>`).join("");
  render()}).catch(e=>{$("dDay").textContent="Az adatok nem töltődtek be.";console.error(e)});
 }
