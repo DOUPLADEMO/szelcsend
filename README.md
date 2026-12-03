@@ -1,3 +1,5 @@
+<a href="https://doupla.com"><img src="brand/doupla-logo-blue.png" alt="DOUPLA – Do more." height="56"></a>
+
 # Szélcsend kreatívgép
 
 Demó arról, hogyan lesz egy idősor-előrejelzésből automatikusan hirdetés. Egy fiktív, 42 szobás balatonfüredi szálloda foglaltságát a Google TimesFM-3 modellje jelzi előre szegmensenként. A gép napról napra figyeli, kilóg-e a valóság az előrejelzési sávból, és ha igen, a helyzethez illő kreatívot élesíti: kép, hirdetésszöveg, Google-címsorok, médiaakció.
@@ -48,4 +50,7 @@ A TimesFM-3 súlyai a Hugging Face-en nem kereskedelmi licenc alatt érhetők el
 Az oldal GitHub Pages-en fut a `main` ág gyökeréből. Saját domainhez: Settings → Pages → Custom domain, a DNS-ben pedig egy `CNAME` rekord a `douplademo.github.io` címre (aldomainnél), vagy `A` rekordok a GitHub Pages IP-ire (gyökérdomainnél).
 
 ---
-DOUPLA Creative & Digital
+
+**Made by DOUPLA for demo purposes.** A szálloda, az adatok és a hirdetések kitaláltak, a képek AI-val készültek.
+
+© 2026 DOUPLA Kft. · [doupla.com](https://doupla.com) · hello@doupla.com
