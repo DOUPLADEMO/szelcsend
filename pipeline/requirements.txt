@@ -1,0 +1,4 @@
+numpy
+pandas
+torch
+timesfm[torch]>=3.0
