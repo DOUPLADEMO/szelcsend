@@ -50,7 +50,7 @@ A TimesFM-3 súlyai a Hugging Face-en nem kereskedelmi licenc alatt érhetők el
 
 ## Saját domain
 
-Az oldal GitHub Pages-en fut a `main` ág gyökeréből. Saját domainhez: Settings → Pages → Custom domain, a DNS-ben pedig egy `CNAME` rekord a `douplademo.github.io` címre (aldomainnél), vagy `A` rekordok a GitHub Pages IP-ire (gyökérdomainnél).
+Az oldal GitHub Pages-en fut a `main` ág gyökeréből. Jelenleg: https://szelcsend.douplademo.com. Saját domainhez: Settings → Pages → Custom domain, a DNS-ben pedig egy `CNAME` rekord a `douplademo.github.io` címre (aldomainnél), vagy `A` rekordok a GitHub Pages IP-ire (gyökérdomainnél).
 
 ---
 
