@@ -6,6 +6,10 @@ Prediktív és proaktív marketing demó. Egy fiktív, 42 szobás balatonfüredi
 
 A szálloda és az adatok kitaláltak. Az előrejelzés valódi modellfuttatás eredménye.
 
+## Alap
+
+Botond Boros nyílt kísérletére épül: [botondboros/timesfm3-hungary-tourism](https://github.com/botondboros/timesfm3-hungary-tourism) (MIT). Onnan jön a modellválasztás (`google/timesfm-3.0-pytorch`, zero-shot), a naptári covariate-ek használata és a „tavaly ugyanekkor” mérce. Ő országos havi Eurostat-adaton tesztelt, itt egy fiktív hotel szintetikus napi adata fut.
+
 ## Mi van a repóban
 
 ```

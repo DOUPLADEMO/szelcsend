@@ -189,6 +189,8 @@ summary{cursor:pointer;min-height:32px}
 .lang{display:flex;margin-left:auto;border:1px solid #ffffff40;border-radius:10px;overflow:hidden}
 .top .lang button{border:0;border-radius:0;min-width:48px;background:transparent;font-weight:600}
 .top .lang button[aria-pressed="true"]{background:#fff;color:#0c4a5e}
+.based{margin:8px 0 0;font-size:14px;color:#ffffffd0}
+.based a{white-space:nowrap;color:#fff;text-decoration:underline;text-underline-offset:3px;border:0}
 </style>
 </head>
 <body>
@@ -198,6 +200,7 @@ summary{cursor:pointer;min-height:32px}
   <div>
    <h1 data-t="h1">Szélcsend kreatívgép</h1>
    <p data-t="sub">Fiktív, 42 szobás balatonfüredi hotel. TimesFM-3 előrejelzés, előre gyártott kampányok.</p>
+   <p class="based"><span data-t="based"></span> <a href="https://github.com/botondboros/timesfm3-hungary-tourism" target="_blank" rel="noopener">timesfm3-hungary-tourism ↗</a></p>
   </div>
   <div class="clock"><span class="big" id="dDate">…</span><small id="dDay">…</small></div>
   <div class="ctrl">
@@ -295,7 +298,7 @@ const T={
   all:"Összes",lgBand:"TimesFM-3 sáv (10–90%)",lgP50:"várható érték",lgAct:"tény",lgPro:"proaktív kampányhét",lgTrig:"reaktív trigger",
   feed:"Hírfolyam 4:5",sponsored:"Szponzorált",sponsoredFeed:"Szponzorált · Meta hírfolyam",demoAd:"Demó hirdetés",kStrat:"Stratégia: ",kAct:"Médiaakció: ",kRsa:"Google keresési címsorok",
   gFill:"kitöltés",gProtect:"védekezés",gLead:"előfutás",segsTitle:"Szegmensek, utolsó 21 nap",segsNote:"Kék: a sáv alatt. Borostyán: a sáv felett.",shockTitle:"Zavarj bele a valóságba",logTitle:"Élesítések naplója",libTitle:"Előre gyártott képkönyvtár",
-  srcNote:"Szintetikus adat, google/timesfm-3.0-pytorch, naptári covariate-ekkel. A modell súlyai nem kereskedelmi licenc alatt érhetők el.",shockSum:"A szimulációba épített események",footP:"A hotel, az adatok és a hirdetések kitaláltak.",
+  based:"Botond Boros nyílt TimesFM-3 turisztikai kísérletére építve:",srcNote:"Alap: Botond Boros timesfm3-hungary-tourism repója (MIT licenc). Ugyanaz a modell (google/timesfm-3.0-pytorch, zero-shot, finomhangolás nélkül) és ugyanaz a logika: ismert jövőbeli naptári covariate-ek, a mérce pedig a „tavaly ugyanekkor”. Ő országos havi Eurostat-adaton tesztelt, ez a demó egy fiktív hotel szintetikus napi adatán fut, mert szállodai foglalási adat nem nyilvános. A modell súlyai nem kereskedelmi licenc alatt érhetők el.",shockSum:"A szimulációba épített események",footP:"A hotel, az adatok és a hirdetések kitaláltak.",
   rooms42:"42 szoba",today:"ma",preProduced:"Előre gyártott",baseCamp:"Alapkampány",live:"élesítve",nlSubj:"Hírlevél tárgysor",newsletter:"Hírlevél",langChip:"HU",
   stPlan:"tervezett",stLead:"előfutás",stRun:"fut",stDone:"lezárult",fill:"kitöltés",protect:"védekezés",full:"telt",
   kWhy:"Miért",kLaunch:"Indítás",kStake:"Tét*",kLive:"Élesített változat",stakeNote:"*58 000 Ft-os átlagos szobaárral számolva.",emptyLog:"Még nem indult semmi. Indítsd el a szimulációt.",
@@ -304,7 +307,7 @@ const T={
   all:"All",lgBand:"TimesFM-3 band (10–90%)",lgP50:"expected",lgAct:"actual",lgPro:"proactive campaign week",lgTrig:"reactive trigger",
   feed:"Feed 4:5",sponsored:"Sponsored",sponsoredFeed:"Sponsored · Meta feed",demoAd:"Demo ad",kStrat:"Strategy: ",kAct:"Media action: ",kRsa:"Google search headlines",
   gFill:"fill",gProtect:"protect",gLead:"lead time",segsTitle:"Segments, last 21 days",segsNote:"Blue: below the band. Amber: above the band.",shockTitle:"Mess with reality",logTitle:"Activation log",libTitle:"Pre-produced image library",
-  srcNote:"Synthetic data, google/timesfm-3.0-pytorch with calendar covariates. The model weights are released under a non-commercial licence.",shockSum:"Events built into the simulation",footP:"The hotel, the data and the ads are fictional.",
+  based:"Built on Botond Boros's open TimesFM-3 tourism experiment:",srcNote:"Based on Botond Boros's timesfm3-hungary-tourism repo (MIT licence). Same model (google/timesfm-3.0-pytorch, zero-shot, no fine-tuning) and same logic: known-future calendar covariates, with “same time last year” as the benchmark. He tested on national monthly Eurostat data; this demo runs on synthetic daily data for a fictional hotel, because hotel booking data isn't public. The model weights are released under a non-commercial licence.",shockSum:"Events built into the simulation",footP:"The hotel, the data and the ads are fictional.",
   rooms42:"42 rooms",today:"today",preProduced:"Pre-produced",baseCamp:"Base campaign",live:"live",nlSubj:"Newsletter subject",newsletter:"Newsletter",langChip:"EN",
   stPlan:"planned",stLead:"lead-in",stRun:"running",stDone:"closed",fill:"fill",protect:"protect",full:"full",
   kWhy:"Why",kLaunch:"Launch",kStake:"At stake*",kLive:"Live variant",stakeNote:"*Assumes an average room rate of HUF 58,000.",emptyLog:"Nothing has launched yet. Start the simulation.",
